@@ -7,7 +7,7 @@ B.Tech AI & Data Science @ <a href="https://kongu.ac.in">Kongu Engineering Colle
 
 [![LinkedIn](https://img.shields.io/badge/-Vipin%20S%20S-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/vipin-s-s-)](https://linkedin.com/in/vipin-s-s-)
 [![GitHub followers](https://img.shields.io/github/followers/ivipin7?label=Follow&style=social)](https://github.com/ivipin7)
-[![Portfolio](https://img.shields.io/badge/Portfolio-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://ivipin17.vercel.app)](https://ivipin17.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://vipinss.dev)](https://vipinss.dev)
 [![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=LeetCode&logoColor=black)](https://leetcode.com/u/Vipin_SS/)
 ![Profile Views](https://komarev.com/ghpvc/?username=ivipin7&color=0e75b6&style=flat-square&label=Profile+Views)
 
@@ -181,7 +181,7 @@ const vipin = {
 <a href="https://github.com/ivipin7" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://ivipin17.vercel.app" target="_blank">
+<a href="https://vipinss.dev" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=black"/>
 </a>
 <a href="mailto:ivipin17@gmail.com" target="_blank">
